@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1000" viewBox="0 0 1000 1000" role="img" aria-labelledby="title desc">
+  <title id="title">Placeholder depoimento</title>
+  <desc id="desc">Imagem temporaria para foto de cliente.</desc>
+  <defs>
+    <linearGradient id="bg4" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fff7ec"/>
+      <stop offset="100%" stop-color="#e5fff6"/>
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="1000" fill="url(#bg4)"/>
+  <circle cx="500" cy="380" r="220" fill="#fff" stroke="#d8d0c1" stroke-width="6"/>
+  <rect x="200" y="680" width="600" height="120" rx="14" fill="#f9f3e6"/>
+  <text x="500" y="760" text-anchor="middle" font-family="Manrope, Arial, sans-serif" font-size="42" fill="#1f1f1f" font-weight="700">FOTO DO CLIENTE</text>
+</svg>
